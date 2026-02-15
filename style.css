@@ -1,0 +1,90 @@
+/* ----------------- STYLE GLOBAL ----------------- */
+body {
+    background-color: #f4f6f7;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+    color: #1a1a1a;
+}
+
+/* ----------------- MENU ----------------- */
+nav {
+    background-color: #1a5276;
+    padding: 10px 0;
+    margin-bottom: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #f0c674;
+}
+
+/* ----------------- TITRES ----------------- */
+h1 {
+    color: #1a5276;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #2874a6;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* ----------------- PARAGRAPHES ----------------- */
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* ----------------- LISTE FORMATIONS ----------------- */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: white;
+    margin: 10px auto;
+    padding: 12px 15px;
+    border-radius: 8px;
+    width: 300px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* ----------------- IMAGE ----------------- */
+img {
+    margin-top: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+/* ----------------- BOUTON ----------------- */
+button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    font-size: 16px;
+    background-color: #1a5276;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #154360;
+}
+
+/* ----------------- LIEN DU BOUTON ----------------- */
+a {
+    text-decoration: none;
+}
